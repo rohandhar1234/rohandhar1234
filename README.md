@@ -122,6 +122,6 @@ I enjoy solving engineering problems, designing reliable backend systems and bui
   <a href="https://instagram.com/_rohandhar">Instagram ↗</a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=rohandhar1234.rohandhar1234&left_text=Profile%20Visitors" alt="Profile Visitors"/>
-</p>
+</p> -->
